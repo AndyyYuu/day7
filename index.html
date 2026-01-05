@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>Google Advent of Agents 第 7 天：代码执行的重要性</title>
+    <meta name="description" content="Google Advent of Agents 第 7 天，深入解析为什么代码执行是 Agent 的核心能力，以及 ADK Code Executor 带来的价值。">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+                         Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+            line-height: 1.8;
+            color: #222;
+            max-width: 860px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #ffffff;
+        }
+        h1, h2 {
+            line-height: 1.4;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 22px;
+            margin-top: 40px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .highlight {
+            font-weight: bold;
+        }
+        .note {
+            margin-top: 30px;
+            padding: 15px 20px;
+            background: #f5f7fa;
+            border-left: 4px solid #4c73ff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Google Advent of Agents · 第 7 天</h1>
+
+    <p>
+        大语言模型（LLM）可以写代码，而在沙盒环境中，它们甚至可以直接执行代码。
+    </p>
+
+    <p>
+        代码执行并不只是为了 “vibe coding（氛围编程）”。实际上，它是解决复杂问题时<strong>最有效的方法之一</strong>。
+    </p>
+
+    <p>
+        当然，它在数学问题中非常有用——但我们讨论的不仅仅是数学。
+    </p>
+
+    <p>
+        我们讨论的是这样一种 Agent：它们可以<strong>编写、执行、调试、优化，并最终交付可用的「工具」</strong>，而且是在任何需要的时候。
+    </p>
+
+    <h2>为什么代码执行对 Agent 如此重要？</h2>
+
+    <p>
+        很多时候，<span class="highlight">几行代码</span>就是最高效的解决方案。
+    </p>
+
+    <ul>
+        <li>代码是<strong>确定性的</strong></li>
+        <li>代码是<strong>精确的</strong></li>
+        <li>代码本身就是<strong>描述流程的另一种语言</strong></li>
+    </ul>
+
+    <p>
+        当 Agent 能够执行代码时，它们就不再只是“生成建议”，而是可以真正<strong>把事情做完</strong>。
+    </p>
+
+    <h2>ADK 的 Code Executor 能为你带来什么？</h2>
+
+    <ul>
+        <li>开箱即用的 <span class="highlight">BuiltInCodeExecutor</span></li>
+        <li>可在本地机器或托管云沙盒中运行</li>
+        <li>
+            兼容多种云沙盒环境，包括：
+            <ul>
+                <li>Agent Engine</li>
+                <li>Google Kubernetes Engine</li>
+                <li>Daytona</li>
+            </ul>
+        </li>
+        <li>Agent 可以编写、测试、调试并不断迭代代码</li>
+        <li>
+            最终输出可以是：
+            <ul>
+                <li>代码执行的结果</li>
+                <li>或已经可直接使用的完整代码</li>
+            </ul>
+        </li>
+        <li>无需复杂配置，只需启用工具即可</li>
+    </ul>
+
+    <h2>实际案例与学习资源</h2>
+
+    <p>
+        如果你想亲眼看看它是如何工作的，这里有一些非常棒的入门资源：
+    </p>
+
+    <ul>
+        <li>
+            全新的 <span class="highlight">adk-samples</span>（零售选址策略示例），
+            展示了代码执行与 Google Search、Google Maps 的结合使用
+        </li>
+        <li>
+            一份<strong>循序渐进的入门 Notebook</strong>，系统讲解了 Code Execution 的全部内容
+        </li>
+    </ul>
+    
+    <h2>Links</h2>
+    <ul>
+        <li>
+            <a href="https://github.com/google/adk-samples/tree/main/python/agents/retail-ai-location-strategy" target="_blank">售 AI 选址策略：自主化门店选址与市场分析s 的结合使用</a>
+        </li>
+        <li>
+           <a href="https://github.com/GoogleCloudPlatform/generative-ai/blob/main/agents/agent_engine/tutorial_get_started_with_code_execution.ipynb" target="_blank">代码执行全解析：从基础到实战（Step by Step）</a>
+        
+        </li>
+    </ul>
+
+    <div class="note">
+        这是一座真正的“知识金矿”，涵盖了 Agent 时代中<strong>极其重要的核心能力</strong。
+    </div>
+
+
+</body>
+</html>
